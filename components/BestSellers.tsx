@@ -89,7 +89,7 @@ export default function BestSellers() {
               autoplay
               gap="gap-4 lg:gap-8"
               itemClassName="px-3 scroll-px-3 lg:px-[52px] lg:scroll-px-[52px]"
-              arrowOffset="left-[26px] right-[26px]"
+              arrowOffset="lg:left-[26px] lg:right-[26px]"
               arrowInset="top-0 bottom-[128px]"
               arrowClassName="btn-round h-[50px] w-[50px] bg-black/15 backdrop-blur-sm disabled:opacity-60"
               progressClassName="mx-3 mt-10 w-auto lg:mx-[45px]"

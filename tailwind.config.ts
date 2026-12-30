@@ -1,4 +1,8 @@
 import type { Config } from "tailwindcss";
+// `tailwindcss/plugin` is CommonJS; `require` keeps the callable export
+// whichever loader (jiti, ts-node, webpack) reads this config.
+// eslint-disable-next-line @typescript-eslint/no-var-requires
+const plugin = require("tailwindcss/plugin") as typeof import("tailwindcss/plugin");
 
 /**
  * Design system mirrored from the reference wellness storefront.
@@ -208,7 +212,19 @@ const config: Config = {
       },
     },
   },
-  plugins: [],
+  plugins: [
+    /**
+     * Input-method variants. Screen width does not tell you whether the
+     * visitor is pointing with a finger or a mouse — a 1280px laptop can have
+     * a touchscreen and a 1024px tablet never has a cursor. `coarse:` sizes a
+     * control for the thumb; `fine:` is its complement. Using these instead of
+     * a width breakpoint keeps touch sizing out of the desktop layout.
+     */
+    plugin(({ addVariant }) => {
+      addVariant("coarse", "@media (pointer: coarse)");
+      addVariant("fine", "@media (pointer: fine)");
+    }),
+  ],
 };
 
 export default config;

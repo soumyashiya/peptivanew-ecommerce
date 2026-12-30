@@ -61,7 +61,7 @@ function LoginInner() {
             <label htmlFor="password" className="text-small font-medium text-black">
               Password
             </label>
-            <Link href="/forgot-password" className="text-small text-grey-700 underline-offset-4 hover:text-black hover:underline">
+            <Link href="/forgot-password" className="text-small text-grey-700 underline-offset-4 hover:text-black hover:underline coarse:inline-block coarse:py-1">
               Forgot password?
             </Link>
           </div>
@@ -81,7 +81,7 @@ function LoginInner() {
               onClick={() => setShowPw((v) => !v)}
               aria-pressed={showPw}
               aria-label={showPw ? "Hide password" : "Show password"}
-              className="absolute right-2 top-1/2 -translate-y-1/2 rounded-md px-2 py-1 text-small font-medium text-grey-700 transition-colors hover:text-black"
+              className="absolute right-2 top-1/2 -translate-y-1/2 rounded-md px-2 py-1 text-small font-medium text-grey-700 transition-colors hover:text-black coarse:px-3 coarse:py-3"
             >
               {showPw ? "Hide" : "Show"}
             </button>

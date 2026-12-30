@@ -81,7 +81,7 @@ function Dashes({ count, index, onPick }: { count: number; index: number; onPick
           aria-label={`Show slide ${n + 1}`}
           aria-current={n === index ? "true" : undefined}
           onClick={() => onPick(n)}
-          className="py-2"
+          className="tap-safe py-2"
         >
           <span className="dash block" data-active={n === index} />
         </button>
@@ -155,10 +155,14 @@ export default function AboutView() {
             </div>
           </div>
 
-          <button type="button" aria-label="Previous" onClick={() => story.go(-1)} className={`${ROUND} absolute left-0 top-1/2 hidden -translate-x-1/2 -translate-y-1/2 lg:inline-flex`}>
+          {/* Straddle the card edge only from `xl`, where the 1190px column is
+              already inset far enough from the window to hold half an arrow.
+              At `lg` the column runs to the gutter and the arrows would hang
+              off the left of the viewport, so they sit just inside instead. */}
+          <button type="button" aria-label="Previous" onClick={() => story.go(-1)} className={`${ROUND} absolute left-6 top-1/2 hidden -translate-y-1/2 lg:inline-flex xl:left-0 xl:-translate-x-1/2`}>
             <ChevronLeftIcon />
           </button>
-          <button type="button" aria-label="Next" onClick={() => story.go(1)} className={`${ROUND} absolute right-0 top-1/2 hidden -translate-y-1/2 translate-x-1/2 lg:inline-flex`}>
+          <button type="button" aria-label="Next" onClick={() => story.go(1)} className={`${ROUND} absolute right-6 top-1/2 hidden -translate-y-1/2 lg:inline-flex xl:right-0 xl:translate-x-1/2`}>
             <ChevronRightIcon />
           </button>
         </div>

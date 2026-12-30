@@ -93,19 +93,22 @@ function TrendingCard() {
   return (
     <div className="rounded-lg border border-grey-200 bg-white p-6 sm:p-8">
       <div className="grid gap-8 lg:grid-cols-[minmax(0,260px)_1fr] lg:gap-10">
-        <div className="self-center">
+        <div className="min-w-0 self-center">
           <p className="eyebrow">Start with our best sellers</p>
           <p className="mt-2 text-h3 font-normal text-plum-700">
             Trending right now
           </p>
         </div>
 
-        <div className="grid gap-x-8 gap-y-1 sm:grid-cols-2">
+        {/* `min-w-0` on the grid item: without it the rows' intrinsic minimum
+            (thumbnail + price + chevron) sets the column width and pushes the
+            whole footer — and so every page — past a 320px viewport. */}
+        <div className="grid min-w-0 gap-x-8 gap-y-1 sm:grid-cols-2">
           {picks.map((p) => (
             <Link
               key={p.slug}
               href={`/products/${p.slug}`}
-              className="group flex items-center gap-4 border-b border-grey-200 py-3 last:border-b-0 sm:last:border-b"
+              className="group flex min-w-0 items-center gap-3 border-b border-grey-200 py-3 last:border-b-0 sm:gap-4 sm:last:border-b"
             >
               <span
                 className={`relative h-11 w-11 flex-none overflow-hidden rounded-md ${p.bg}`}
@@ -130,7 +133,7 @@ function TrendingCard() {
 
           <Link
             href="/products"
-            className="group flex items-center gap-4 border-b border-grey-200 py-3 last:border-b-0 sm:last:border-b"
+            className="group flex min-w-0 items-center gap-3 border-b border-grey-200 py-3 last:border-b-0 sm:gap-4 sm:last:border-b"
           >
             <span className="inline-flex h-11 w-11 flex-none items-center justify-center rounded-md bg-tint-lavender-50 text-plum-700">
               <TagIcon width={19} height={19} />
@@ -210,8 +213,11 @@ function NewsletterForm() {
   }
 
   return (
-    <form onSubmit={submit} className="w-full">
-      <div className="flex items-center gap-2 rounded-md border border-grey-300 bg-white pl-4 pr-2">
+    // `min-w-0` on the form and the row below: an <input>'s intrinsic width
+    // is its min-content contribution, so without it the field sets a ~320px
+    // floor that the narrowest phones cannot absorb.
+    <form onSubmit={submit} className="w-full min-w-0">
+      <div className="flex min-w-0 items-center gap-2 rounded-md border border-grey-300 bg-white pl-4 pr-2">
         <input
           type="email"
           required
@@ -305,7 +311,7 @@ export default function Footer() {
               </p>
             </div>
 
-            <div className="flex items-start gap-3">
+            <div className="flex min-w-0 items-start gap-3">
               <NewsletterForm />
               <div className="hidden flex-none gap-2 sm:flex">
                 <a

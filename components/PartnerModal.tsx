@@ -263,7 +263,10 @@ export default function PartnerModal() {
               <Link
                 href="/products"
                 onClick={close}
-                className="inline-flex h-[52px] flex-1 items-center justify-center gap-2 rounded-md bg-black px-6 text-base font-medium text-white transition-opacity duration-fast hover:opacity-85"
+                /* `flex-1` only from `sm`, where the pair sits in a row: in
+                   the stacked column it resolves against the block axis and
+                   crushes the button to its text height. */
+                className="inline-flex h-[52px] items-center justify-center gap-2 rounded-md bg-black px-6 text-base font-medium text-white transition-opacity duration-fast hover:opacity-85 sm:flex-1"
               >
                 Shop the range
                 <ArrowRight width={16} height={16} />
@@ -271,7 +274,7 @@ export default function PartnerModal() {
               <Link
                 href="/science"
                 onClick={close}
-                className="inline-flex h-[52px] flex-1 items-center justify-center rounded-md border border-black px-6 text-base font-medium text-black transition-colors duration-fast hover:bg-black/[0.04]"
+                className="inline-flex h-[52px] items-center justify-center rounded-md border border-black px-6 text-base font-medium text-black transition-colors duration-fast hover:bg-black/[0.04] sm:flex-1"
               >
                 How we verify
               </Link>

@@ -1,0 +1,587 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#home"
+  - generic [ref=e5]:
+    - link "Third-party tested — view reports" [ref=e7] [cursor=pointer]:
+      - /url: /#why
+      - text: Third-party tested — view reports
+      - generic [aria-hidden] [ref=e8]: →
+    - generic [ref=e10]:
+      - generic [ref=e27]: "4.8"
+      - generic [ref=e28]: rating
+    - generic [ref=e30]: Cold-chain shipping on every order
+  - banner [ref=e31]:
+    - generic [ref=e33]:
+      - link "Peptiva Labs home" [ref=e34] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e35]:
+          - text: Peptiva
+          - generic [ref=e36]: Labs
+          - generic [aria-hidden] [ref=e37]: ®
+      - generic [ref=e38]:
+        - link "Cart, 0 items" [ref=e39] [cursor=pointer]:
+          - /url: /cart
+        - button "Search" [ref=e44] [cursor=pointer]
+        - button "Open menu" [ref=e50] [cursor=pointer]
+  - generic [aria-hidden]:
+    - button
+    - generic:
+      - generic:
+        - textbox:
+          - /placeholder: Search products
+        - button
+      - generic:
+        - link:
+          - /url: /products/bpc-157-tb-500
+          - generic:
+            - generic: BPC-157 + TB-500
+            - generic: 40 mg dual blend
+        - link:
+          - /url: /products/glow
+          - generic:
+            - generic: Glow
+            - generic: 5 mg · 70 mg options
+        - link:
+          - /url: /products/retatrutide
+          - generic:
+            - generic: Retatrutide 20mg
+            - generic: 20 mg pre-filled pen
+        - link:
+          - /url: /products/tirzepatide
+          - generic:
+            - generic: Tirzepatide
+            - generic: 5 / 20 / 40 mg
+  - generic [aria-hidden]:
+    - generic:
+      - link:
+        - /url: /
+        - generic:
+          - text: Peptiva
+          - generic: Labs
+          - generic [aria-hidden]: ®
+      - button
+    - generic:
+      - navigation:
+        - link:
+          - /url: /products
+          - text: Shop
+        - link:
+          - /url: /science
+          - text: Science
+        - link:
+          - /url: /reviews
+          - text: Reviews
+        - link:
+          - /url: /about
+          - text: About
+        - link:
+          - /url: /contact
+          - text: Contact
+      - paragraph: Your account
+      - generic:
+        - link:
+          - /url: /login
+          - text: Sign in
+        - link:
+          - /url: /register
+          - text: Create account
+      - link:
+        - /url: /products
+        - text: Shop all
+  - main [ref=e53]:
+    - generic [ref=e54]:
+      - generic [ref=e61]:
+        - generic [ref=e68]:
+          - generic [ref=e69]:
+            - generic [ref=e70]:
+              - generic [ref=e71]: HPLC
+              - text: Third-party tested
+            - generic [ref=e72]:
+              - text: Free shipping via
+              - generic [ref=e73]: cold-chain
+          - generic [ref=e74]:
+            - heading [level=1] [ref=e75]:
+              - text: Where research
+              - emphasis [ref=e76]: meets purity
+            - link "Shop all" [ref=e77] [cursor=pointer]:
+              - /url: /products
+          - generic [ref=e78]:
+            - button "Show slide 1" [ref=e79] [cursor=pointer]
+            - button "Show slide 2" [ref=e82] [cursor=pointer]
+            - button "Show slide 3" [ref=e84] [cursor=pointer]
+            - button "Show slide 4" [ref=e86] [cursor=pointer]
+            - button "Show slide 5" [ref=e88] [cursor=pointer]
+        - generic [ref=e92]:
+          - list [ref=e93]:
+            - listitem [ref=e94]: Janoshik Analytical
+            - listitem [ref=e95]: HPLC Verified
+            - listitem [ref=e96]:
+              - generic [ref=e97]: LC·MS
+            - listitem [ref=e98]: ColdChain
+            - listitem [ref=e99]:
+              - generic [ref=e100]: Purity
+            - listitem [ref=e101]:
+              - generic [ref=e102]: BatchTraced
+            - listitem [ref=e103]:
+              - generic [ref=e104]: Tamper-Evident
+            - listitem [ref=e109]: iso grade
+            - listitem [ref=e110]: Sealed
+            - listitem [ref=e111]: ResearchStandard.
+          - list [aria-hidden] [ref=e112]:
+            - listitem [ref=e113]: Janoshik Analytical
+            - listitem [ref=e114]: HPLC Verified
+            - listitem [ref=e115]:
+              - generic [ref=e116]: LC·MS
+            - listitem [ref=e117]: ColdChain
+            - listitem [ref=e118]:
+              - generic [ref=e119]: Purity
+            - listitem [ref=e120]:
+              - generic [ref=e121]: BatchTraced
+            - listitem [ref=e122]:
+              - generic [ref=e123]: Tamper-Evident
+            - listitem [ref=e128]: iso grade
+            - listitem [ref=e129]: Sealed
+            - listitem [ref=e130]: ResearchStandard.
+      - generic [ref=e131]:
+        - generic [ref=e132]:
+          - img "Rated 4.8 out of 5" [ref=e133]
+          - strong [ref=e149]: "4.8"
+        - generic [ref=e151]:
+          - strong [ref=e152]: 100%
+          - text: batches tested
+    - generic [ref=e154]:
+      - heading "Peptiva Labs best sellers" [level=2] [ref=e155]
+      - group "Best selling products" [ref=e159]:
+        - article [ref=e161]:
+          - link "Glow Best seller" [ref=e162] [cursor=pointer]:
+            - /url: /products/glow
+            - img "Glow" [ref=e163]
+            - generic [ref=e164]: Best seller
+          - generic [ref=e165]:
+            - heading [level=3] [ref=e166]:
+              - link "Glow" [ref=e167] [cursor=pointer]:
+                - /url: /products/glow
+            - generic [ref=e168]:
+              - img "Rated 4.9 out of 5" [ref=e169]
+              - generic [ref=e185]: 287 reviews
+            - paragraph [ref=e186]: from $ 100
+        - article [ref=e188]:
+          - link "BPC-157 + TB-500 Best seller" [ref=e189] [cursor=pointer]:
+            - /url: /products/bpc-157-tb-500
+            - img "BPC-157 + TB-500" [ref=e190]
+            - generic [ref=e191]: Best seller
+          - generic [ref=e192]:
+            - heading [level=3] [ref=e193]:
+              - link "BPC-157 + TB-500" [ref=e194] [cursor=pointer]:
+                - /url: /products/bpc-157-tb-500
+            - generic [ref=e195]:
+              - img "Rated 4.8 out of 5" [ref=e196]
+              - generic [ref=e212]: 412 reviews
+            - paragraph [ref=e213]: $ 130
+        - article [ref=e215]:
+          - link "Tirzepatide Best seller" [ref=e216] [cursor=pointer]:
+            - /url: /products/tirzepatide
+            - img "Tirzepatide" [ref=e217]
+            - generic [ref=e218]: Best seller
+          - generic [ref=e219]:
+            - heading [level=3] [ref=e220]:
+              - link "Tirzepatide" [ref=e221] [cursor=pointer]:
+                - /url: /products/tirzepatide
+            - generic [ref=e222]:
+              - img "Rated 4.8 out of 5" [ref=e223]
+              - generic [ref=e239]: 698 reviews
+            - paragraph [ref=e240]: from $ 100
+        - article [ref=e242]:
+          - link "Retatrutide 40mg Limited" [ref=e243] [cursor=pointer]:
+            - /url: /products/retatrutide-40mg
+            - img "Retatrutide 40mg" [ref=e244]
+            - generic [ref=e245]: Limited
+          - generic [ref=e246]:
+            - heading [level=3] [ref=e247]:
+              - link "Retatrutide 40mg" [ref=e248] [cursor=pointer]:
+                - /url: /products/retatrutide-40mg
+            - generic [ref=e249]:
+              - img "Rated 4.8 out of 5" [ref=e250]
+              - generic [ref=e266]: 244 reviews
+            - paragraph [ref=e267]: $ 180
+        - article [ref=e269]:
+          - link "NAD+ 1,000mg Limited" [ref=e270] [cursor=pointer]:
+            - /url: /products/nad-plus-1000mg
+            - img "NAD+ 1,000mg" [ref=e271]
+            - generic [ref=e272]: Limited
+          - generic [ref=e273]:
+            - heading [level=3] [ref=e274]:
+              - link "NAD+ 1,000mg" [ref=e275] [cursor=pointer]:
+                - /url: /products/nad-plus-1000mg
+            - generic [ref=e276]:
+              - img "Rated 4.6 out of 5" [ref=e277]
+              - generic [ref=e293]: 176 reviews
+            - paragraph [ref=e294]: $ 140
+        - article [ref=e296]:
+          - link "CJC-1295 New" [ref=e297] [cursor=pointer]:
+            - /url: /products/cjc-1295
+            - img "CJC-1295" [ref=e298]
+            - generic [ref=e299]: New
+          - generic [ref=e300]:
+            - heading [level=3] [ref=e301]:
+              - link "CJC-1295" [ref=e302] [cursor=pointer]:
+                - /url: /products/cjc-1295
+            - generic [ref=e303]:
+              - img "Rated 4.7 out of 5" [ref=e304]
+              - generic [ref=e320]: 86 reviews
+            - paragraph [ref=e321]: $ 110
+        - article [ref=e323]:
+          - link "MOTS-C New" [ref=e324] [cursor=pointer]:
+            - /url: /products/mots-c
+            - img "MOTS-C" [ref=e325]
+            - generic [ref=e326]: New
+          - generic [ref=e327]:
+            - heading [level=3] [ref=e328]:
+              - link "MOTS-C" [ref=e329] [cursor=pointer]:
+                - /url: /products/mots-c
+            - generic [ref=e330]:
+              - img "Rated 4.8 out of 5" [ref=e331]
+              - generic [ref=e347]: 104 reviews
+            - paragraph [ref=e348]: $ 140
+        - article [ref=e350]:
+          - link "Tesamorelin New" [ref=e351] [cursor=pointer]:
+            - /url: /products/tesamorelin
+            - img "Tesamorelin" [ref=e352]
+            - generic [ref=e353]: New
+          - generic [ref=e354]:
+            - heading [level=3] [ref=e355]:
+              - link "Tesamorelin" [ref=e356] [cursor=pointer]:
+                - /url: /products/tesamorelin
+            - generic [ref=e357]:
+              - img "Rated 4.7 out of 5" [ref=e358]
+              - generic [ref=e374]: 158 reviews
+            - paragraph [ref=e375]: $ 120
+    - generic [ref=e379]:
+      - heading "Build your Peptiva Labs research protocol" [level=2] [ref=e380]
+      - generic [ref=e383]:
+        - link "Blends" [ref=e384] [cursor=pointer]:
+          - /url: /products?category=blends
+        - link "Metabolic" [ref=e389] [cursor=pointer]:
+          - /url: /products?category=metabolic
+        - link "Recovery" [ref=e394] [cursor=pointer]:
+          - /url: /products?category=recovery
+        - link "Skin & hair" [ref=e399] [cursor=pointer]:
+          - /url: /products?category=skin-hair
+        - link "Anti-ageing" [ref=e404] [cursor=pointer]:
+          - /url: /products?category=anti-ageing
+        - link "Energy" [ref=e409] [cursor=pointer]:
+          - /url: /products?category=energy
+    - generic [ref=e415]:
+      - heading "Why Peptiva Labs compounds hold up" [level=2] [ref=e417]
+      - generic [ref=e420]:
+        - img "Ingredients that survive the assay" [ref=e422]
+        - generic [ref=e425]:
+          - generic [ref=e426]:
+            - heading "Ingredients that survive the assay" [level=3] [ref=e427]
+            - paragraph [ref=e428]: Every batch is submitted to an independent laboratory before it is listed. We publish the certificate, the batch code and the verification link — not a marketing claim.
+          - generic [ref=e432]:
+            - button "Previous" [ref=e433] [cursor=pointer]
+            - button "Next" [ref=e436] [cursor=pointer]
+    - generic [ref=e440]:
+      - heading "Peptiva Labs, tested and trusted by researchers" [level=2] [ref=e441]
+      - generic [ref=e442]:
+        - link "1,800+ Assays on file" [ref=e447] [cursor=pointer]:
+          - /url: /science
+        - link "1,600+ Customer reviews" [ref=e455] [cursor=pointer]:
+          - /url: /reviews
+      - link "Shop now" [ref=e460] [cursor=pointer]:
+        - /url: /products
+    - generic [ref=e461]:
+      - generic [ref=e464]:
+        - heading "Loved by the Peptiva Labs community" [level=2] [ref=e465]: Loved by the Peptiva Labscommunity
+        - generic [ref=e467]:
+          - list [ref=e468]:
+            - listitem [ref=e469]:
+              - paragraph [ref=e482]: Gym session
+              - button "Play Gym session" [ref=e483] [cursor=pointer]
+            - listitem [ref=e487]:
+              - paragraph [ref=e500]: Evening wind-down
+              - button "Play Evening wind-down" [ref=e501] [cursor=pointer]
+            - listitem [ref=e505]:
+              - paragraph [ref=e518]: Park walk
+              - button "Play Park walk" [ref=e519] [cursor=pointer]
+            - listitem [ref=e523]:
+              - paragraph [ref=e536]: Studio shoot
+              - button "Play Studio shoot" [ref=e537] [cursor=pointer]
+            - listitem [ref=e541]:
+              - paragraph [ref=e554]: Dinner out
+              - button "Play Dinner out" [ref=e555] [cursor=pointer]
+          - list [aria-hidden] [ref=e559]:
+            - listitem [ref=e560]:
+              - paragraph [ref=e573]: Gym session
+              - button [aria-hidden] [ref=e574] [cursor=pointer]
+            - listitem [ref=e578]:
+              - paragraph [ref=e591]: Evening wind-down
+              - button [aria-hidden] [ref=e592] [cursor=pointer]
+            - listitem [ref=e596]:
+              - paragraph [ref=e609]: Park walk
+              - button [aria-hidden] [ref=e610] [cursor=pointer]
+            - listitem [ref=e614]:
+              - paragraph [ref=e627]: Studio shoot
+              - button [aria-hidden] [ref=e628] [cursor=pointer]
+            - listitem [ref=e632]:
+              - paragraph [ref=e645]: Dinner out
+              - button [aria-hidden] [ref=e646] [cursor=pointer]
+      - generic [ref=e652]:
+        - img "The most analytically honest material we can supply" [ref=e654]
+        - generic [ref=e657]:
+          - generic [ref=e658]:
+            - heading "The most analytically honest material we can supply" [level=3] [ref=e659]
+            - paragraph [ref=e660]: Independently assayed, batch-coded, traceable.
+          - generic [ref=e661]:
+            - button "Show slide 1" [ref=e662] [cursor=pointer]
+            - button "Show slide 2" [ref=e664] [cursor=pointer]
+            - button "Show slide 3" [ref=e666] [cursor=pointer]
+      - paragraph [ref=e670]: Backed by real analysis, not marketing claims
+    - generic [ref=e672]:
+      - generic [ref=e673]:
+        - img "Researcher holding two Peptiva kits" [ref=e675]
+        - generic [ref=e677]:
+          - heading "Save up to 15% on Peptiva Labs multi‑kit orders" [level=2] [ref=e678]
+          - paragraph [ref=e679]: Researchers pair compounds across a study — volume pricing is applied automatically at checkout.
+          - link "Bundle and save" [ref=e680] [cursor=pointer]:
+            - /url: /products
+      - generic [ref=e681]:
+        - generic [ref=e684]:
+          - generic [ref=e685]: Third-party assayed
+          - generic [ref=e686]: Janoshik Analytical
+        - generic [ref=e689]:
+          - generic [ref=e690]: Sealed & tamper-evident
+          - generic [ref=e691]: Filled under control
+        - generic [ref=e694]:
+          - generic [ref=e695]: Cold-chain shipping
+          - generic [ref=e696]: 2–8°C, insulated
+    - generic [ref=e698]:
+      - generic [ref=e699]:
+        - img "Sealed reference material prepared for analysis" [ref=e701]
+        - generic [ref=e702]:
+          - 'heading "Peptiva Labs: fully-disclosed formulations" [level=2] [ref=e703]'
+          - paragraph [ref=e704]:
+            - text: Unverified raw material, Undisclosed excipients, Repackaged bulk powder, Ambient-temperature transit, Batch codes that lead nowhere, Certificates you cannot check will
+            - strong [ref=e705]: never be part of our orders
+            - text: .
+      - link "Shop now" [ref=e707] [cursor=pointer]:
+        - /url: /products
+    - generic [ref=e710]:
+      - generic [ref=e711]:
+        - heading "Join the labs who verify with Peptiva Labs" [level=2] [ref=e712]
+        - paragraph [ref=e713]: Verified customer reviews
+      - generic [ref=e714]:
+        - tablist "Review type" [ref=e715]:
+          - tab "Product reviews" [selected] [ref=e716] [cursor=pointer]
+          - tab "Company reviews" [ref=e717] [cursor=pointer]
+        - generic [ref=e718]:
+          - generic [ref=e719]: Search reviews
+          - textbox "Search reviews" [ref=e720]
+      - group "Customer reviews" [ref=e724]:
+        - figure "Tirzepatide" [ref=e725]:
+          - img "Rated 5 out of 5" [ref=e727]
+          - blockquote [ref=e744]: “Packaging was easily the cleanest I've seen from any research peptide supplier — sealed, labelled and cold-stored properly. Replies on WhatsApp arrived in minutes.”
+          - generic [ref=e745]:
+            - generic [ref=e746]: Hassan Al Marri
+            - generic [ref=e747]: Verified buyer
+        - figure "Retatrutide 20mg" [ref=e748]:
+          - img "Rated 5 out of 5" [ref=e750]
+          - blockquote [ref=e767]: “Certificate matched the batch code on the device. That sounds basic, but it is the first time I have been able to check it end to end.”
+          - generic [ref=e768]:
+            - generic [ref=e769]: Dr. Aisha Khan
+            - generic [ref=e770]: Verified buyer
+        - figure "BPC-157 + TB-500" [ref=e771]:
+          - img "Rated 4 out of 5" [ref=e773]
+          - blockquote [ref=e789]: “Arrived cold, arrived sealed, arrived on the day they said. Documentation was in the box rather than buried in an email.”
+          - generic [ref=e790]:
+            - generic [ref=e791]: Leila Haddad
+            - generic [ref=e792]: Verified buyer
+        - figure "NAD+ 1,000mg" [ref=e793]:
+          - img "Rated 5 out of 5" [ref=e795]
+          - blockquote [ref=e812]: “Two sealed pens, one information sheet, no surprises. Reordering was a single click from the account page.”
+          - generic [ref=e813]:
+            - generic [ref=e814]: Priya Nair
+            - generic [ref=e815]: Verified buyer
+    - generic [ref=e819]:
+      - generic [ref=e820]:
+        - paragraph [ref=e821]: Get in touch
+        - heading "Questions for Peptiva Labs about a batch or order?" [level=2] [ref=e822]
+        - paragraph [ref=e823]: A real person reads every message — no ticket queue, no bots. Reach out about lab reports, bulk research orders, or anything else and we’ll get back to you fast.
+        - list [ref=e824]:
+          - listitem [ref=e825]:
+            - link "Email sales@peptivalabs.com" [ref=e826] [cursor=pointer]:
+              - /url: mailto:sales@peptivalabs.com
+              - generic [ref=e831]:
+                - generic [ref=e832]: Email
+                - generic [ref=e833]: sales@peptivalabs.com
+          - listitem [ref=e834]:
+            - generic [ref=e839]:
+              - generic [ref=e840]: Response time
+              - generic [ref=e841]: Within 1 business day, Mon–Fri
+          - listitem [ref=e842]:
+            - link "Already ordered? Track an existing shipment" [ref=e843] [cursor=pointer]:
+              - /url: /track-order
+              - generic [ref=e849]:
+                - generic [ref=e850]: Already ordered?
+                - generic [ref=e851]: Track an existing shipment
+      - generic [ref=e852]:
+        - heading "Send a message" [level=3] [ref=e853]
+        - paragraph [ref=e854]: Fill this in and your email app will open with everything pre-filled — just hit send.
+        - generic [ref=e855]:
+          - generic [ref=e856]:
+            - generic [ref=e857]: Name
+            - textbox "Name" [ref=e858]:
+              - /placeholder: Jane Doe
+          - generic [ref=e859]:
+            - generic [ref=e860]: Email
+            - textbox "Email" [ref=e861]:
+              - /placeholder: you@lab.com
+          - generic [ref=e862]:
+            - generic [ref=e863]: Message
+            - textbox "Message" [ref=e864]:
+              - /placeholder: How can we help?
+          - button "Send message" [ref=e865] [cursor=pointer]
+  - contentinfo [ref=e868]:
+    - generic [ref=e869]:
+      - generic [ref=e871]:
+        - generic [ref=e872]:
+          - paragraph [ref=e873]: Start with our best sellers
+          - paragraph [ref=e874]: Trending right now
+        - generic [ref=e875]:
+          - link "BPC-157 + TB-500 $ 130" [ref=e876] [cursor=pointer]:
+            - /url: /products/bpc-157-tb-500
+            - generic [ref=e878]: BPC-157 + TB-500
+            - generic [ref=e879]: $ 130
+          - link "Glow from $ 100" [ref=e882] [cursor=pointer]:
+            - /url: /products/glow
+            - generic [ref=e884]: Glow
+            - generic [ref=e885]: from $ 100
+          - link "Retatrutide 20mg $ 100" [ref=e888] [cursor=pointer]:
+            - /url: /products/retatrutide
+            - generic [ref=e890]: Retatrutide 20mg
+            - generic [ref=e891]: $ 100
+          - link "Shop the full range" [ref=e894] [cursor=pointer]:
+            - /url: /products
+      - generic [ref=e902]:
+        - generic [ref=e903]:
+          - heading "Help with your order" [level=3] [ref=e904]
+          - list [ref=e905]:
+            - listitem [ref=e906]:
+              - link "My account" [ref=e907] [cursor=pointer]:
+                - /url: /account
+            - listitem [ref=e912]:
+              - link "Track my order" [ref=e913] [cursor=pointer]:
+                - /url: /track-order
+            - listitem [ref=e920]:
+              - link "Delivery" [ref=e921] [cursor=pointer]:
+                - /url: /shipping-policy
+            - listitem [ref=e927]:
+              - link "Contact us" [ref=e928] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=e933]:
+          - heading "Shop" [level=3] [ref=e934]
+          - list [ref=e935]:
+            - listitem [ref=e936]:
+              - link "All products" [ref=e937] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=e938]:
+              - link "Your cart" [ref=e939] [cursor=pointer]:
+                - /url: /cart
+            - listitem [ref=e940]:
+              - link "Checkout" [ref=e941] [cursor=pointer]:
+                - /url: /checkout
+        - generic [ref=e942]:
+          - heading "Science" [level=3] [ref=e943]
+          - list [ref=e944]:
+            - listitem [ref=e945]:
+              - link "BPC-157 + TB-500" [ref=e946] [cursor=pointer]:
+                - /url: /products/bpc-157-tb-500
+            - listitem [ref=e947]:
+              - link "Tirzepatide" [ref=e948] [cursor=pointer]:
+                - /url: /products/tirzepatide
+            - listitem [ref=e949]:
+              - link "Retatrutide" [ref=e950] [cursor=pointer]:
+                - /url: /products/retatrutide
+            - listitem [ref=e951]:
+              - link "Glow" [ref=e952] [cursor=pointer]:
+                - /url: /products/glow
+            - listitem [ref=e953]:
+              - link "NAD+" [ref=e954] [cursor=pointer]:
+                - /url: /products/nad-plus-1000mg
+        - generic [ref=e955]:
+          - heading "Company & reviews" [level=3] [ref=e956]
+          - list [ref=e957]:
+            - listitem [ref=e958]:
+              - link "About" [ref=e959] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e960]:
+              - link "How we verify" [ref=e961] [cursor=pointer]:
+                - /url: /science
+            - listitem [ref=e962]:
+              - link "Customer reviews" [ref=e963] [cursor=pointer]:
+                - /url: /reviews
+            - listitem [ref=e964]:
+              - link "Press" [ref=e965] [cursor=pointer]:
+                - /url: /press
+        - generic [ref=e966]:
+          - heading "Policies" [level=3] [ref=e967]
+          - list [ref=e968]:
+            - listitem [ref=e969]:
+              - link "Shipping policy" [ref=e970] [cursor=pointer]:
+                - /url: /shipping-policy
+            - listitem [ref=e971]:
+              - link "Refund policy" [ref=e972] [cursor=pointer]:
+                - /url: /refund-policy
+            - listitem [ref=e973]:
+              - link "Privacy policy" [ref=e974] [cursor=pointer]:
+                - /url: /privacy-policy
+            - listitem [ref=e975]:
+              - link "Terms of service" [ref=e976] [cursor=pointer]:
+                - /url: /terms-of-service
+      - generic [ref=e978]:
+        - generic [ref=e979]:
+          - paragraph [ref=e980]: Stay in touch
+          - paragraph [ref=e981]: Batch drops and early access.
+        - generic [ref=e982]:
+          - generic [ref=e983]:
+            - generic [ref=e984]:
+              - textbox "Email address" [ref=e985]
+              - button "Join" [disabled] [ref=e986]
+            - generic [ref=e989]:
+              - checkbox "I agree to receive research updates. Unsubscribe anytime." [checked] [ref=e990]
+              - text: I agree to receive research updates. Unsubscribe anytime.
+          - generic [ref=e991]:
+            - link "Peptiva Labs on Instagram" [ref=e992] [cursor=pointer]:
+              - /url: https://instagram.com
+            - link "Peptiva Labs on LinkedIn" [ref=e997] [cursor=pointer]:
+              - /url: https://linkedin.com
+      - generic [ref=e1001]:
+        - generic [ref=e1002]:
+          - generic [ref=e1003]:
+            - text: Peptiva
+            - generic [ref=e1004]: Labs
+            - generic [aria-hidden] [ref=e1005]: ®
+          - paragraph [ref=e1006]: Reference-grade research materials, verified.
+          - paragraph [ref=e1007]: © 2026 Peptiva Labs. All rights reserved. For laboratory research use only — not for human or veterinary use.
+        - generic [ref=e1008]:
+          - generic [ref=e1009]:
+            - generic [ref=e1010]: USD $
+            - generic [ref=e1011]: English
+          - paragraph [ref=e1012]:
+            - text: Something else?
+            - link "Contact us" [ref=e1013] [cursor=pointer]:
+              - /url: /contact
+          - list [ref=e1014]:
+            - listitem [ref=e1015]:
+              - link "Privacy policy" [ref=e1016] [cursor=pointer]:
+                - /url: /privacy-policy
+            - listitem [ref=e1017]:
+              - link "Shipping and returns" [ref=e1018] [cursor=pointer]:
+                - /url: /shipping-policy
+            - listitem [ref=e1019]:
+              - link "Refund policy" [ref=e1020] [cursor=pointer]:
+                - /url: /refund-policy
+            - listitem [ref=e1021]:
+              - link "Terms of service" [ref=e1022] [cursor=pointer]:
+                - /url: /terms-of-service

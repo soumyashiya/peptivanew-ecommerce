@@ -55,7 +55,7 @@ function AnnouncementItem({ item }: { item: (typeof ANNOUNCEMENTS)[number] }) {
   }
   if (item.kind === "link") {
     return (
-      <Link href={item.href} className="inline-flex items-center gap-1.5 underline underline-offset-4">
+      <Link href={item.href} className="inline-flex items-center gap-1.5 underline underline-offset-4 coarse:py-1">
         {item.label}
         <span aria-hidden>→</span>
       </Link>
@@ -305,7 +305,7 @@ function SearchPanel({ open, onClose }: { open: boolean; onClose: () => void }) 
             type="button"
             onClick={onClose}
             aria-label="Close search"
-            className="inline-flex h-9 w-9 flex-none items-center justify-center rounded-full text-grey-700 transition-colors hover:bg-grey-100"
+            className="inline-flex h-9 w-9 flex-none items-center justify-center rounded-full text-grey-700 transition-colors hover:bg-grey-100 coarse:h-11 coarse:w-11"
           >
             <CloseIcon width={18} height={18} />
           </button>
@@ -419,7 +419,9 @@ export default function Navbar() {
               scrolled ? "shadow-nav" : "shadow-tile"
             }`}
           >
-            <Link href="/" aria-label="Peptiva Labs home" className="flex-none">
+            {/* `tap-safe` rather than padding: the header runs on fixed
+                heights, so the target grows without moving the bar. */}
+            <Link href="/" aria-label="Peptiva Labs home" className="tap-safe flex-none">
               <Logo />
             </Link>
 

@@ -22,7 +22,7 @@ export default function Rail({
   className = "",
   itemClassName = "",
   gap = "gap-4 sm:gap-5",
-  arrowOffset = "-left-5 -right-5",
+  arrowOffset = "xl:-left-5 xl:-right-5",
   arrowInset = "inset-y-0",
   arrowClassName = "btn-round",
   progressClassName = "mt-8",
@@ -36,6 +36,12 @@ export default function Rail({
   /** Applied to the rail's own padding so cards can bleed to the shell edge. */
   itemClassName?: string;
   gap?: string;
+  /**
+   * Where the arrows sit once the viewport is wide enough to hold them beside
+   * the rail — so `xl:`-prefixed. Between `lg` and `xl` the page gutter is
+   * narrower than the arrow, so they tuck just inside the rail instead of
+   * hanging off the edge of the viewport.
+   */
   arrowOffset?: string;
   /** Vertical extent of the arrow band, relative to the scroller. */
   arrowInset?: string;
@@ -174,7 +180,7 @@ export default function Rail({
       {/* Arrows sit outside the rail on wide screens, hidden on touch widths
           where the rail is swiped directly. */}
       <div
-        className={`pointer-events-none absolute ${arrowInset} ${arrowOffset} hidden items-center justify-between lg:flex`}
+        className={`pointer-events-none absolute ${arrowInset} left-1 right-1 hidden items-center justify-between lg:flex ${arrowOffset}`}
       >
         <button
           type="button"

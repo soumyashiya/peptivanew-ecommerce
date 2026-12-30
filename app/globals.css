@@ -629,6 +629,38 @@
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }
+
+  /**
+   * Raises a small control to the 44px touch minimum without touching its
+   * box. The extra area is an overlay on a pseudo-element, so nothing
+   * reflows and the control keeps the size the design asks for — a dash, a
+   * 24px page number, an inline "Show" toggle. Scoped to coarse pointers so
+   * mouse-driven layouts are untouched, and only applied where the gap to
+   * the next control is wide enough that the two cannot overlap.
+   */
+  @media (pointer: coarse) {
+    .tap-safe {
+      position: relative;
+    }
+    .tap-safe::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: max(100%, 44px);
+      height: max(100%, 44px);
+      transform: translate(-50%, -50%);
+    }
+
+    /* The standing micro-link sits at 21px, just under the 24px floor
+       WCAG 2.5.8 asks for. Padding rather than line-height, so the
+       underline stays where the design puts it. */
+    .link-micro {
+      display: inline-block;
+      padding-top: 2px;
+      padding-bottom: 2px;
+    }
+  }
 }
 
 /* Respect reduced-motion: no transforms, no infinite marquees. */

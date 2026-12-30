@@ -10,19 +10,18 @@ import { useReveal } from "./useReveal";
  * detail page.
  *
  * The cards are 9:16 clips, and nothing autoplays: each sits on its poster
- * frame with `preload="none"` until it is clicked, so the page costs six
- * small JPEGs rather than ~57MB of video. One clip plays at a time.
+ * frame with `preload="none"` until it is clicked, so the page costs five
+ * small JPEGs rather than ~40MB of video. One clip plays at a time.
  */
 
 const STRIP = [
   // `at` is the second each poster was taken from, so every card rests on
   // a different moment and the clip starts playing from that same frame.
-  { video: "/videos/morning-routine.mp4", caption: "Morning routine", at: 24.6 },
-  { video: "/videos/evening-kitchen.mp4", caption: "Evening wind-down", at: 13.3 },
-  { video: "/videos/climbing-gym.mp4", caption: "Gym session", at: 24.6 },
-  { video: "/videos/beach-towel.mp4", caption: "Midday beach", at: 7.6 },
-  { video: "/videos/park-walk.mp4", caption: "Park walk", at: 6.3 },
-  { video: "/videos/cabin-porch.mp4", caption: "Cabin porch", at: 18 },
+  { video: "/videos/gym-session.mp4", caption: "Gym session", at: 5 },
+  { video: "/videos/evening-kitchen.mp4", caption: "Evening wind-down", at: 7 },
+  { video: "/videos/park-walk.mp4", caption: "Park walk", at: 10.5 },
+  { video: "/videos/studio-shoot.mp4", caption: "Studio shoot", at: 6 },
+  { video: "/videos/dinner-out.mp4", caption: "Dinner out", at: 16 },
 ];
 
 const posterFor = (video: string) =>
@@ -108,7 +107,7 @@ export default function CommunityStrip({
                         videos.current[slot] = el;
                       }}
                       src={s.video}
-                      poster={`${posterFor(s.video)}?v=6`}
+                      poster={`${posterFor(s.video)}?v=7`}
                       aria-hidden
                       muted
                       loop

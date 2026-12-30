@@ -87,7 +87,7 @@ function ReviewCard({ r, wash }: { r: Review; wash: string }) {
               </button>
             )}
             {slug ? (
-              <Link href={`/products/${slug}`} className="text-[13px] text-grey-700 underline underline-offset-4 hover:text-black">
+              <Link href={`/products/${slug}`} className="text-[13px] text-grey-700 underline underline-offset-4 hover:text-black coarse:inline-block coarse:py-1">
                 {r.product}
               </Link>
             ) : (
@@ -169,7 +169,7 @@ function Promises() {
 
       <div className="mt-6 flex justify-center gap-2">
         {PROMISES.map((p, n) => (
-          <button key={p.title} type="button" aria-label={`Show ${p.title}`} aria-current={n === i ? "true" : undefined} onClick={() => setI(n)} className="py-2">
+          <button key={p.title} type="button" aria-label={`Show ${p.title}`} aria-current={n === i ? "true" : undefined} onClick={() => setI(n)} className="tap-safe py-2">
             <span className="dash block" data-active={n === i} />
           </button>
         ))}
@@ -211,7 +211,7 @@ function Summary() {
               role="tab"
               aria-selected={i === tab}
               onClick={() => setTab(i)}
-              className={`border-b-2 pb-1 text-[14px] sm:min-w-[130px] ${i === tab ? "border-black text-black" : "border-grey-300 text-grey-600 hover:text-black"}`}
+              className={`border-b-2 pb-1 text-[14px] coarse:pb-4 coarse:pt-2 sm:min-w-[130px] ${i === tab ? "border-black text-black" : "border-grey-300 text-grey-600 hover:text-black"}`}
             >
               {t.label} ({a.toFixed(1)})
             </button>
@@ -334,7 +334,7 @@ export default function ReviewsView() {
               aria-label="Previous page"
               disabled={current === 0}
               onClick={() => setPage(current - 1)}
-              className="px-1 text-grey-600 hover:text-black disabled:opacity-30"
+              className="px-1 text-grey-600 hover:text-black disabled:opacity-30 coarse:inline-flex coarse:h-11 coarse:w-11 coarse:items-center coarse:justify-center"
             >
               <ChevronLeftIcon width={14} height={14} />
             </button>
@@ -344,7 +344,7 @@ export default function ReviewsView() {
                 type="button"
                 onClick={() => setPage(n)}
                 aria-current={n === current ? "page" : undefined}
-                className={`h-[24px] min-w-[24px] border px-1 text-[11px] ${
+                className={`h-[24px] min-w-[24px] border px-1 text-[11px] coarse:h-9 coarse:min-w-9 coarse:text-[13px] ${
                   n === current ? "border-black text-black" : "border-grey-400 text-grey-600 hover:border-black"
                 }`}
               >
@@ -356,7 +356,7 @@ export default function ReviewsView() {
               aria-label="Next page"
               disabled={current === pages - 1}
               onClick={() => setPage(current + 1)}
-              className="px-1 text-grey-600 hover:text-black disabled:opacity-30"
+              className="px-1 text-grey-600 hover:text-black disabled:opacity-30 coarse:inline-flex coarse:h-11 coarse:w-11 coarse:items-center coarse:justify-center"
             >
               <ChevronRightIcon width={14} height={14} />
             </button>

@@ -165,7 +165,7 @@ export default function ChatWidget() {
           <button
             type="button"
             onClick={() => setOpen(false)}
-            className="rounded-md p-1 text-grey-700 hover:bg-white hover:text-black"
+            className="rounded-md p-1 text-grey-700 hover:bg-white hover:text-black coarse:p-3"
             aria-label="Close"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none">

@@ -62,7 +62,7 @@ export default function Testimonials() {
                   aria-selected={i === tab}
                   data-active={i === tab}
                   onClick={() => setTab(i)}
-                  className="tab"
+                  className="tab coarse:pb-4 coarse:pt-2"
                 >
                   {t.label}
                 </button>
@@ -75,7 +75,7 @@ export default function Testimonials() {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search reviews"
-                className="w-44 bg-transparent text-base text-black outline-none placeholder:text-grey-600"
+                className="w-44 bg-transparent text-base text-black outline-none placeholder:text-grey-600 coarse:py-2.5"
               />
             </label>
           </div>
@@ -89,7 +89,7 @@ export default function Testimonials() {
             <Rail
               ariaLabel="Customer reviews"
               gap="gap-4 lg:gap-6"
-              arrowOffset="-left-[30px] -right-[30px]"
+              arrowOffset="xl:-left-[30px] xl:-right-[30px]"
               arrowClassName="btn-round h-[50px] w-[50px] bg-[rgba(27,27,27,0.55)] disabled:opacity-40"
               itemClassName="-mx-4 -my-10 scroll-px-4 px-4 py-10"
               showProgress={false}

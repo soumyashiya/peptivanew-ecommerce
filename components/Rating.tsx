@@ -20,9 +20,12 @@ export default function Rating({
   label?: string;
 }) {
   return (
-    <div className={`flex items-center gap-2 ${className}`}>
+    /* Wraps rather than overflows: the star row is a fixed ~110px and the
+       count does not hyphenate, so on a 320px card the two together exceed
+       the column. Wider viewports never reach the wrap point. */
+    <div className={`flex flex-wrap items-center gap-2 ${className}`}>
       <span
-        className="flex items-center gap-[2px] text-black"
+        className="flex flex-none items-center gap-[2px] text-black"
         role="img"
         aria-label={`Rated ${value} out of 5`}
       >

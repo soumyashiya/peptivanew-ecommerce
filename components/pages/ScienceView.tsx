@@ -79,7 +79,7 @@ function ProductResult({ product }: { product: Product }) {
             </h2>
             <Link
               href={`/products/${product.slug}`}
-              className="mt-1 hidden flex-none text-[12px] font-medium text-black underline underline-offset-2 hover:opacity-60 sm:block"
+              className="mt-1 hidden flex-none text-[12px] font-medium text-black underline underline-offset-2 hover:opacity-60 coarse:py-1 sm:block"
             >
               View product
             </Link>
@@ -142,7 +142,7 @@ function ProductResult({ product }: { product: Product }) {
           type="button"
           onClick={() => setOpen((v) => !v)}
           aria-expanded={open}
-          className="absolute bottom-0 left-1/2 h-[33px] w-[194px] -translate-x-1/2 translate-y-px border border-b-0 border-black bg-white text-[12px] text-black transition-colors hover:bg-grey-100"
+          className="absolute bottom-0 left-1/2 h-[33px] w-[194px] -translate-x-1/2 translate-y-px border border-b-0 border-black bg-white text-[12px] text-black transition-colors hover:bg-grey-100 coarse:h-11"
         >
           {open ? "Hide lab results" : "Show lab results"}
         </button>

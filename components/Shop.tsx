@@ -318,7 +318,7 @@ function BackedByAnalysis() {
             aria-label={`Show slide ${n + 1}`}
             aria-current={n === i ? "true" : undefined}
             onClick={() => setI(n)}
-            className="py-2"
+            className="tap-safe py-2"
           >
             <span className="dash block w-[26px]" data-active={n === i} />
           </button>
@@ -413,7 +413,7 @@ export default function Shop() {
               <select
                 value={sort}
                 onChange={(e) => setQuery({ sort: e.target.value === "featured" ? "" : e.target.value })}
-                className="appearance-none bg-transparent pr-5 text-small font-medium text-black outline-none"
+                className="appearance-none bg-transparent pr-5 text-small font-medium text-black outline-none coarse:py-3"
               >
                 {SORTS.map((s) => (
                   <option key={s.value} value={s.value}>
@@ -452,7 +452,7 @@ export default function Shop() {
           Peptiva Labs bundles built around your research goals
         </h2>
         <div className="mt-10">
-          <Rail ariaLabel="Research bundles" gap="gap-4" arrowOffset="-left-6 -right-6" showProgress={false}>
+          <Rail ariaLabel="Research bundles" gap="gap-4" arrowOffset="xl:-left-6 xl:-right-6" showProgress={false}>
             {BUNDLES.map((b) => (
               <div key={b.key}>
                 <BundleOffer bundle={b} />
@@ -482,7 +482,7 @@ export default function Shop() {
                   <p className="mb-4 mt-1 min-h-[36px] text-[13px] leading-snug text-black">{f.small}</p>
                   <Link
                     href={`/products/${p.slug}#analysis`}
-                    className="mt-auto inline-flex h-[34px] items-center justify-center rounded-md border border-black text-[13px] text-black transition-colors hover:bg-black hover:text-white"
+                    className="mt-auto inline-flex h-[34px] items-center justify-center rounded-md border border-black text-[13px] text-black transition-colors hover:bg-black hover:text-white coarse:h-11"
                   >
                     Learn more
                   </Link>

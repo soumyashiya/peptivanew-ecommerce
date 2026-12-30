@@ -331,7 +331,7 @@ export default function ProductDetail({
                 </p>
 
                 {product.rating !== undefined && (
-                  <a href="#reviews" className="mt-2 w-fit">
+                  <a href="#reviews" className="mt-2 w-fit coarse:py-1">
                     <Rating
                       value={product.rating}
                       count={product.reviews?.toLocaleString("en-US")}
@@ -1254,7 +1254,7 @@ function CompoundCard({ row, product }: { row: JanoshikRow; product: Product }) 
         type="button"
         onClick={() => setMore((v) => !v)}
         aria-expanded={more}
-        className="mt-3 inline-flex items-center gap-1 text-[12px] font-medium text-black"
+        className="mt-3 inline-flex items-center gap-1 text-[12px] font-medium text-black coarse:py-3"
       >
         {more ? "Show less" : "Show more"}
         <ChevronRightIcon width={12} height={12} className={more ? "-rotate-90" : "rotate-90"} />

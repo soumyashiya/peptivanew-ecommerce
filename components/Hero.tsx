@@ -376,7 +376,7 @@ export default function Hero() {
                   onClick={() => go(i)}
                   aria-label={`Show slide ${i + 1}`}
                   aria-current={i === index ? "true" : undefined}
-                  className="py-2"
+                  className="tap-safe py-2"
                 >
                   <span className="relative block h-[2px] w-10 overflow-hidden rounded-full bg-black/20">
                     {i === index && (

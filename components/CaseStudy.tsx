@@ -98,7 +98,7 @@ export default function CaseStudy() {
                     aria-label={`Show slide ${n + 1}`}
                     aria-current={n === index ? "true" : undefined}
                     onClick={() => setIndex(n)}
-                    className="py-2"
+                    className="tap-safe py-2"
                   >
                     <span className="dash block w-8" data-active={n === index} />
                   </button>

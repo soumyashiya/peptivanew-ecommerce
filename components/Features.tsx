@@ -68,7 +68,7 @@ export default function Features() {
 
               <Link
                 href={c.href}
-                className="group mt-6 inline-flex items-center gap-1.5 text-base text-black"
+                className="group mt-6 inline-flex items-center gap-1.5 text-base text-black coarse:py-2.5"
               >
                 <span className="font-semibold">
                   <CountUp value={c.value} /> {c.label}
